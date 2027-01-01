@@ -65,7 +65,7 @@ git clone https://github.com/YOUR-GITHUB-USERNAME/ev-smart-analytics.git
 ### 2. Navigate to the project folder
 
 ```bash
-cd ev-smart-analytics
+cd ev_smart_analytics
 ```
 
 ### 3. Install the required dependencies
