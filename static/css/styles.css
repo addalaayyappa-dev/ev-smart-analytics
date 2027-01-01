@@ -1,0 +1,34 @@
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:#f5f7fb;color:#172033}.hero{padding:34px 6%;background:linear-gradient(135deg,#123d69,#246b8e);color:white;display:flex;justify-content:space-between;align-items:center;gap:20px}.hero h1{font-size:38px;margin:5px 0}.hero p{max-width:760px}.eyebrow{text-transform:uppercase;letter-spacing:1.5px;font-size:12px;opacity:.8}.nav{display:flex;gap:8px;padding:12px 6%;background:white;position:sticky;top:0;z-index:10;box-shadow:0 2px 8px #00000012}.nav-btn{border:0;background:#eef2f7;padding:10px 16px;border-radius:8px;cursor:pointer}.nav-btn.active{background:#123d69;color:white}.section{display:none;padding:28px 6%}.section.active{display:block}.section-head{margin-bottom:20px}.section-head h2{margin-bottom:5px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.card{background:white;border-radius:14px;padding:20px;box-shadow:0 4px 18px #0000000b}.wide{grid-column:span 2}.card h3{margin-top:0}.card canvas{max-height:360px}.primary{border:0;background:#ff8a22;color:white;padding:11px 17px;border-radius:8px;cursor:pointer;font-weight:bold}.controls{display:flex;gap:12px;align-items:end;flex-wrap:wrap;margin:18px 0}.controls select,.controls input,label input{padding:11px;border:1px solid #ccd4df;border-radius:8px;background:white}.controls select{min-width:210px}label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:bold}.two-col{display:grid;grid-template-columns:1fr 1fr;gap:18px}.highlight{margin-top:18px;padding:16px;background:#eef7ff;border-radius:10px;font-size:20px;font-weight:bold}.result{overflow:auto}.result table{width:100%;border-collapse:collapse;background:white}.result th,.result td{padding:11px;border-bottom:1px solid #e4e8ee;text-align:left}.tip{padding:15px;background:#f0f7f3;border-radius:10px;line-height:1.5}.toast{position:fixed;right:20px;bottom:20px;background:#172033;color:white;padding:12px 16px;border-radius:8px;display:none}@media(max-width:800px){.hero{display:block}.grid,.two-col{grid-template-columns:1fr}.wide{grid-column:span 1}.nav{overflow:auto}.section{padding:20px 4%}}
+.tableau-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+.tableau-card {
+  width: 100%;
+  overflow: hidden;
+}
+
+.tableauPlaceholder {
+  width: 100%;
+  min-height: 650px;
+  position: relative;
+}
+
+.tableauViz {
+  width: 100%;
+  height: 650px;
+}
+
+@media (max-width: 768px) {
+
+  .tableauPlaceholder {
+    min-height: 500px;
+  }
+
+  .tableauViz {
+    height: 500px;
+  }
+
+}

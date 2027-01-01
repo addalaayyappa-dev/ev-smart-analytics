@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EV Smart Analytics</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+  <script src="https://public.tableau.com/javascripts/api/viz_v1.js"></script>
+</head>
+<body>
+<header class="hero">
+  <div>
+    <p class="eyebrow">Business Intelligence • Electric Vehicles</p>
+    <h1>EV Smart Analytics</h1>
+    <p>Explore EV specifications, charging infrastructure, comparison, range and practical analysis in one platform.</p>
+  </div>
+  <button id="shareBtn" class="primary">Share Dashboard</button>
+</header>
+
+<nav class="nav">
+  <button data-target="dashboard" class="nav-btn active">Dashboard</button>
+  <button data-target="compare" class="nav-btn">Compare EVs</button>
+  <button data-target="tools" class="nav-btn">Charging & Range</button>
+  <button data-target="recommend" class="nav-btn">Recommendation</button>
+</nav>
+<main>
+<section id="dashboard" class="section active">
+
+  <div class="section-head">
+    <div>
+      <h2>Interactive Dashboard</h2>
+      <p>
+        Interactive EV and charging-station visualizations created using Tableau.
+      </p>
+    </div>
+  </div>
+
+  <div class="tableau-grid">
+
+    <!-- 1. Charging Stations -->
+    <article class="card tableau-card wide">
+      <h3>Charging Stations by Region and Type in India</h3>
+
+      <div class="tableauPlaceholder">
+        <object class="tableauViz">
+
+          <param name="host_url"
+                 value="https%3A%2F%2Fpublic.tableau.com%2F">
+
+          <param name="embed_code_version" value="3">
+
+          <param name="site_root" value="">
+
+          <param name="name"
+                 value="1_1_17833511587610/Chargingstationsbyregionandtypeinindia">
+
+          <param name="tabs" value="no">
+          <param name="toolbar" value="yes">
+          <param name="animate_transition" value="yes">
+          <param name="display_static_image" value="yes">
+          <param name="display_spinner" value="yes">
+          <param name="display_overlay" value="yes">
+          <param name="display_count" value="yes">
+          <param name="language" value="en-US">
+
+        </object>
+      </div>
+    </article>
+
+
+    <!-- 2. EV Cars -->
+    <article class="card tableau-card wide">
+      <h3>EV Cars in India</h3>
+
+      <div class="tableauPlaceholder">
+        <object class="tableauViz">
+
+          <param name="host_url"
+                 value="https%3A%2F%2Fpublic.tableau.com%2F">
+
+          <param name="embed_code_version" value="3">
+
+          <param name="site_root" value="">
+
+          <param name="name"
+                 value="Book2_17833485649150/EVCarsinIndia">
+
+          <param name="tabs" value="no">
+          <param name="toolbar" value="yes">
+          <param name="animate_transition" value="yes">
+          <param name="display_static_image" value="yes">
+          <param name="display_spinner" value="yes">
+          <param name="display_overlay" value="yes">
+          <param name="display_count" value="yes">
+          <param name="language" value="en-US">
+
+        </object>
+      </div>
+    </article>
+
+
+    <!-- 3. Top Speed -->
+    <article class="card tableau-card wide">
+      <h3>Top Speed for Different Brands</h3>
+
+      <div class="tableauPlaceholder">
+        <object class="tableauViz">
+
+          <param name="host_url"
+                 value="https%3A%2F%2Fpublic.tableau.com%2F">
+
+          <param name="embed_code_version" value="3">
+
+          <param name="site_root" value="">
+
+          <param name="name"
+                 value="Book4_17833522420050/TopspeedfordifferentBrands">
+
+          <param name="tabs" value="no">
+          <param name="toolbar" value="yes">
+          <param name="animate_transition" value="yes">
+          <param name="display_static_image" value="yes">
+          <param name="display_spinner" value="yes">
+          <param name="display_overlay" value="yes">
+          <param name="display_count" value="yes">
+          <param name="language" value="en-US">
+
+        </object>
+      </div>
+    </article>
+
+
+    <!-- 4. Body Style -->
+    <article class="card tableau-card wide">
+      <h3>Brands According to Body Style</h3>
+
+      <div class="tableauPlaceholder">
+        <object class="tableauViz">
+
+          <param name="host_url"
+                 value="https%3A%2F%2Fpublic.tableau.com%2F">
+
+          <param name="embed_code_version" value="3">
+
+          <param name="site_root" value="">
+
+          <param name="name"
+                 value="Book7_17833557624470/BrandsaccordingtoBodystyle">
+
+          <param name="tabs" value="no">
+          <param name="toolbar" value="yes">
+          <param name="animate_transition" value="yes">
+          <param name="display_static_image" value="yes">
+          <param name="display_spinner" value="yes">
+          <param name="display_overlay" value="yes">
+          <param name="display_count" value="yes">
+          <param name="language" value="en-US">
+
+        </object>
+      </div>
+    </article>
+
+
+    <!-- 5. Price -->
+    <article class="card tableau-card wide">
+      <h3>Price for Different Cars in India</h3>
+
+      <div class="tableauPlaceholder">
+        <object class="tableauViz">
+
+          <param name="host_url"
+                 value="https%3A%2F%2Fpublic.tableau.com%2F">
+
+          <param name="embed_code_version" value="3">
+
+          <param name="site_root" value="">
+
+          <param name="name"
+                 value="Book5_17833529877980/PricefordifferentcarsinIndia">
+
+          <param name="tabs" value="no">
+          <param name="toolbar" value="yes">
+          <param name="animate_transition" value="yes">
+          <param name="display_static_image" value="yes">
+          <param name="display_spinner" value="yes">
+          <param name="display_overlay" value="yes">
+          <param name="display_count" value="yes">
+          <param name="language" value="en-US">
+
+        </object>
+      </div>
+    </article>
+
+
+    <!-- 6. Powertrain -->
+    <article class="card tableau-card wide">
+      <h3>Brand Filtered by Power Train Type</h3>
+
+      <div class="tableauPlaceholder">
+        <object class="tableauViz">
+
+          <param name="host_url"
+                 value="https%3A%2F%2Fpublic.tableau.com%2F">
+
+          <param name="embed_code_version" value="3">
+
+          <param name="site_root" value="">
+
+          <param name="name"
+                 value="Book8_17833579739130/BrandfilteredbyPowerTrainType">
+
+          <param name="tabs" value="no">
+          <param name="toolbar" value="yes">
+          <param name="animate_transition" value="yes">
+          <param name="display_static_image" value="yes">
+          <param name="display_spinner" value="yes">
+          <param name="display_overlay" value="yes">
+          <param name="display_count" value="yes">
+          <param name="language" value="en-US">
+
+        </object>
+      </div>
+    </article>
+
+  </div>
+
+</section>
+
+<section id="compare" class="section">
+    <div class="section-head">
+        <div>
+            <h2>Compare EVs</h2>
+            <p>Select up to three vehicles.</p>
+        </div>
+    </div>
+
+    <div class="controls">
+
+        <select id="car1">
+            <option value="">Select EV</option>
+        </select>
+
+        <select id="car2">
+            <option value="">Select EV</option>
+        </select>
+
+        <select id="car3">
+            <option value="">Select EV</option>
+        </select>
+
+        <button id="compareBtn" class="primary">
+            Compare
+        </button>
+
+    </div>
+
+    <div id="compareResult" class="result"></div>
+</section>
+
+<section id="tools" class="section">
+  <div class="two-col">
+    <article class="card">
+      <h2>Charging Cost Calculator</h2>
+      <p>Estimate charging cost using battery capacity and electricity rate.</p>
+      <label>Battery capacity (kWh)<input id="battery" type="number" value="40"></label>
+      <label>Start charge (%)<input id="start" type="number" value="20"></label>
+      <label>End charge (%)<input id="end" type="number" value="80"></label>
+      <label>Electricity rate (₹/kWh)<input id="rate" type="number" value="10"></label>
+      <button id="costBtn" class="primary">Calculate</button>
+      <div id="costResult" class="highlight"></div>
+    </article>
+    <article class="card">
+      <h2>Range Analysis</h2>
+      <p>Use the dashboard range visualization or compare EVs to understand the driving-range differences between models.</p>
+      <div class="tip">Higher range can reduce the frequency of charging for the same travel requirement, while actual range depends on driving conditions.</div>
+    </article>
+  </div>
+</section>
+<section id="recommend" class="section">
+
+    <div class="section-head">
+        <div>
+            <h2>EV Recommendation</h2>
+            <p>Find EVs based on your budget and required range.</p>
+        </div>
+    </div>
+
+    <div class="controls">
+
+        <input
+            type="number"
+            id="budget"
+            placeholder="Budget (₹ lakh)"
+        >
+
+        <input
+            type="number"
+            id="minRange"
+            placeholder="Minimum range (km)"
+        >
+
+        <button id="recommendBtn" class="primary">
+            Find EVs
+        </button>
+
+    </div>
+
+    <div id="recommendResult" class="result"></div>
+
+</section>
+
+</main>
+
+<div id="toast" class="toast"></div>
+<script src="{{ url_for('static', filename='js/scripts.js') }}"></script>
+<script src="https://public.tableau.com/javascripts/api/viz_v1.js"></script>
+</body>
+</html>
